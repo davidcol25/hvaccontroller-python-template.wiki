@@ -22,6 +22,9 @@ Documentation relative à l'exécution du projet.
 ### Variables d'environnement
 * `HVAC_HOST`: Lien HTTP de l'API du capteur de température.
 * `HVAC_TOKEN`: API token nécessaire pour faire les requêtes HTTP
+* `MIN_TEMP`: Température minimale pour que le capteur déclenche l'induction de chaleur
+* `MAX_TEMP`: Température minimale pour que le capteur déclenche l'induction de froid
+* `NB_TICK`: Nombre de ticks durant lesquels le capteur va induire de la chaleur ou du froid.
 ## Structure des branches.
 Nous avons utilisé la structure de branche basé sur [Gitflow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow). Cela nous a permis de vérifier en plusieurs étapes, l'intégralité du code et sa conformité aux exigences avant de le déployer en production.
 
