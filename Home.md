@@ -18,14 +18,10 @@ Documentation relative à l'exécution du projet.
 1. Clonez ce dépôt (_repository_).
 2. [Installation et activation](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/) de l'environnement virtuel
 3. Installer les librairies nécessaires avec la commande: `pip install -r requirements.txt` 
-4. Remplacez les variables d'environnement dans le fichier `.env`
-5. Lancez le script `menu.py` à l'aide de la commande: `python menu.py`
+4. Lancez le script `main.py` à l'aide de la commande: `python main.py`
 ### Variables d'environnement
-* `OWNER`: Nom d'utilisateur du répertoire.
-* `REPO`: Nom du répertoire
-* `GITHUB_TOKEN`: Jeton d'accès
-* `PROJECT_ID`: Identifiant du répertoire. 
-### Pour plus d'information, consultez la [Wiki](https://github.com/davidcol25/tp1-gr1-eq20-H2022/wiki/Metriques)
+* `HVAC_HOST`: Lien HTTP de l'API du capteur de température.
+* `HVAC_TOKEN`: API token nécessaire pour faire les requêtes HTTP
 ## Structure des branches.
 Nous avons utilisé la structure de branche basé sur [Gitflow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow). Cela nous a permis de vérifier en plusieurs étapes, l'intégralité du code et sa conformité aux exigences avant de le déployer en production.
 
