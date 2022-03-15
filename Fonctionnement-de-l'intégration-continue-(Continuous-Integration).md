@@ -1,6 +1,9 @@
-## Structure des branches.
-Nous avons utilisé la structure de branche basé sur [Gitflow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow). Cela nous a permis de vérifier en plusieurs étapes, l'intégralité du code et sa conformité aux exigences avant de le déployer en production.
+## Pre-commit hook
+Ce hook est déclenché lorsque nous faisons un commit dans nos répertoires locaux. Ce dernier exécute les tests unitaires et le formatage du code à l'aide de la libraire [Black](https://github.com/psf/black)
 
-### `main`
-Branche principale, déploiement en production.
-Il est interdit de pousser un commit directement sur cette branche, il faut merge les changements depuis la branche `develop` ou à partir d'une branche `hotfix`
+## GitHub Action - Run Unit tests
+Lorsque nous faisons un push vers le répertoire remote d'une branche 'feature/**', le GitHub Action 'Run unit tests' est déclenché, cet action exécute encore une fois les tests unitaires et se termine avec succès si les tests unitaires passent.
+Également, lorsque nous créons un pull-request d'une branche 'feature/**' vers développent ou de développent vers main, ce GitHub action est exécuté.
+
+## GitHub Action - CI to DockerHub
+Lorsque nous faisons un pull-request de développent vers main, le GitHub action CI to DockerHub est exécuté. Ce dernier utilise les actions de GitHub qui construisent l'image de Docker à partir du Dockerfile et ensuite, avec le variables DOCKERHUB_USERNAME et DOCKERHUB_PASSWORD, qui sont sauvegardées dans des secrets, le GitHub action se connecte à DockerHub et fait le déploiement de la nouvelle image.
