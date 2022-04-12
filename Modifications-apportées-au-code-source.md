@@ -10,4 +10,5 @@ Avec SQLALCHEMY, nous avons crée les tables Temperature et Evenements afin de s
 ![image](https://user-images.githubusercontent.com/8601759/163026060-6fe1c0c0-bcd7-4cc3-a7be-abf1da65ba12.png)
 
 Ensuite, lorsque nous recevons des données, nous utilisons encore une fois les methodes de SQLALCHEMY pour faire l'insertion des données:
+
 ![image](https://user-images.githubusercontent.com/8601759/163026196-79e4a36f-2b47-4823-925a-291c57e1b83e.png)
