@@ -4,7 +4,7 @@ Les modifications apportés sont les suivantes:
   *mysql+mysqlconnector://DB_USERNAME:DB_PASSWORD@DB_HOST/DB_NAME*
 - Ce lien nous permet de faire la connexion avec la BD de PlanetScale.
 
-# Utilisation de la librairie SQLALCHEMY pour faire la connexion et la creation des tables
+# Utilisation de la librairie [SQLALCHEMY](https://www.sqlalchemy.org/)pour faire la connexion et la creation des tables
 L'utilisation de SQLACHEMY qui est un ORM très utilisé en python pour aider à faire le lien entre les entités en python et les tables en mysql.
 Avec SQLALCHEMY, nous avons crée les tables Temperature et Evenements afin de sauvegarder les données qui sont recues par le simulateur.
 
