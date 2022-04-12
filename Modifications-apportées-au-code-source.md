@@ -7,6 +7,7 @@ Les modifications apportés sont les suivantes:
 # Utilisation de la librairie SQLALCHEMY pour faire la connexion et la creation des tables
 L'utilisation de SQLACHEMY qui est un ORM très utilisé en python pour aider à faire le lien entre les entités en python et les tables en mysql.
 Avec SQLALCHEMY, nous avons crée les tables Temperature et Evenements afin de sauvegarder les données qui sont recues par le simulateur.
+
 ![image](https://user-images.githubusercontent.com/8601759/163026060-6fe1c0c0-bcd7-4cc3-a7be-abf1da65ba12.png)
 
 Ensuite, lorsque nous recevons des données, nous utilisons encore une fois les methodes de SQLALCHEMY pour faire l'insertion des données:
